@@ -90,9 +90,11 @@ export const createStyles = palette =>
       borderBottomWidth: 1,
       borderBottomColor: palette.navigationBorder,
     },
+    // app-community#1447: tab bars are 40px tall; active indicator stays on tabActive.
     tabItem: {
       flex: 1,
-      paddingVertical: 16,
+      minHeight: 40,
+      justifyContent: 'center',
       alignItems: 'center',
     },
     tabActive: {
