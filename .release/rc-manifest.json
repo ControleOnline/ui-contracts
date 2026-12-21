@@ -1,0 +1,18 @@
+{
+  "version": "1.6.92",
+  "rc": 1,
+  "branch": "rc/1.6.92-rc.1",
+  "baseMaster": "b6a567cd11be491d6959947c236ae5814ab6e3fb",
+  "baseTag": "v1.6.91",
+  "tasks": [
+    34
+  ],
+  "taskRepository": "ControleOnline/ui-contracts",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/ui-contracts": "e949ce04e0aaf925fed0553112bc602effb24d93"
+  },
+  "sources": {
+    "task-34": "e949ce04e0aaf925fed0553112bc602effb24d93"
+  }
+}
