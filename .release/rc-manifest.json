@@ -1,18 +1,18 @@
 {
-  "version": "1.6.91",
+  "version": "1.6.92",
   "rc": 1,
-  "branch": "rc/1.6.91-rc.1",
-  "baseMaster": "3ed55e3999c1c7e4447d19a891187b170912242d",
-  "baseTag": "v1.6.90",
+  "branch": "rc/1.6.92-rc.1",
+  "baseMaster": "b6a567cd11be491d6959947c236ae5814ab6e3fb",
+  "baseTag": "v1.6.91",
   "tasks": [
-    1447
+    34
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/ui-contracts",
   "frozen": true,
   "repositories": {
-    "ControleOnline/ui-contracts": "e791892a4633e934f57ba2c0c83166b9857cde7d"
+    "ControleOnline/ui-contracts": "e949ce04e0aaf925fed0553112bc602effb24d93"
   },
   "sources": {
-    "task-1447": "e791892a4633e934f57ba2c0c83166b9857cde7d"
+    "task-34": "e949ce04e0aaf925fed0553112bc602effb24d93"
   }
 }
